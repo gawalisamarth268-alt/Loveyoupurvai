@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I Love You Purvai</title>
+  <style>
+    body {
+      background: #ffe6f0;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      padding-top: 60px;
+    }
+    h1 {
+      font-size: 42px;
+      font-weight: bold;
+    }
+    button {
+      font-size: 20px;
+      padding: 15px 25px;
+      margin: 20px;
+      cursor: pointer;
+      border-radius: 10px;
+      border: none;
+    }
+    #love {
+      background: #ff4d6d;
+      color: white;
+    }
+    #hate {
+      background: #444;
+      color: white;
+    }
+    video {
+      margin-top: 30px;
+      width: 300px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>I love you Purvai ❤️</h1>
+
+  <button id="love" onclick="playLove()">I love you too</button>
+  <button id="hate" onclick="playHate()">I hate you</button>
+
+  <br>
+
+  <video id="loveVideo" controls>
+    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+  </video>
+
+  <video id="hateVideo" controls>
+    <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+  </video>
+
+  <script>
+    function playLove() {
+      document.getElementById("hateVideo").style.display = "none";
+      let v = document.getElementById("loveVideo");
+      v.style.display = "block";
+      v.play();
+    }
+
+    function playHate() {
+      document.getElementById("loveVideo").style.display = "none";
+      let v = document.getElementById("hateVideo");
+      v.style.display = "block";
+      v.play();
+    }
+  </script>
+
+</body>
+</html>
